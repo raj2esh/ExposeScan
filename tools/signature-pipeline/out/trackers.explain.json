@@ -1,0 +1,662 @@
+[
+ {
+  "sdk": "firebase-analytics",
+  "prefix": "com.google.firebase.analytics",
+  "decision": "descend",
+  "reason": "shared with sdk_crashlytics, sdk_onesignal; trying narrower packages"
+ },
+ {
+  "sdk": "firebase-analytics",
+  "prefix": "com.google.firebase.analytics.AnalyticsKt",
+  "decision": "accept-class",
+  "reason": "unique class inside shared package com.google.firebase.analytics"
+ },
+ {
+  "sdk": "firebase-analytics",
+  "prefix": "com.google.firebase.analytics.ConsentBuilder",
+  "decision": "accept-class",
+  "reason": "unique class inside shared package com.google.firebase.analytics"
+ },
+ {
+  "sdk": "firebase-analytics",
+  "prefix": "com.google.firebase.analytics.FirebaseAnalytics",
+  "decision": "accept-class",
+  "reason": "unique class inside shared package com.google.firebase.analytics"
+ },
+ {
+  "sdk": "firebase-analytics",
+  "prefix": "com.google.firebase.analytics.GoogleAnalyticsServerPreviewActivity",
+  "decision": "accept-class",
+  "reason": "unique class inside shared package com.google.firebase.analytics"
+ },
+ {
+  "sdk": "firebase-analytics",
+  "prefix": "com.google.firebase.analytics.ParametersBuilder",
+  "decision": "accept-class",
+  "reason": "unique class inside shared package com.google.firebase.analytics"
+ },
+ {
+  "sdk": "firebase-analytics",
+  "prefix": "com.google.firebase.analytics.connector",
+  "decision": "descend",
+  "reason": "shared with sdk_crashlytics, sdk_onesignal; trying narrower packages"
+ },
+ {
+  "sdk": "firebase-analytics",
+  "prefix": "com.google.firebase.analytics.connector.AnalyticsConnectorImpl",
+  "decision": "accept-class",
+  "reason": "unique class inside shared package com.google.firebase.analytics.connector"
+ },
+ {
+  "sdk": "firebase-analytics",
+  "prefix": "com.google.firebase.analytics.connector.internal",
+  "decision": "accept",
+  "reason": "unique to firebase-analytics among 15 other reference APKs; 8 classes"
+ },
+ {
+  "sdk": "firebase-analytics",
+  "prefix": "com.google.firebase.analytics.ktxtesting",
+  "decision": "reject",
+  "reason": "only 1 class(es); needs >=3"
+ },
+ {
+  "sdk": "firebase-analytics",
+  "prefix": "com.google.android.gms.measurement",
+  "decision": "descend",
+  "reason": "shared with ads; trying narrower packages"
+ },
+ {
+  "sdk": "firebase-analytics",
+  "prefix": "com.google.android.gms.measurement.AppMeasurement",
+  "decision": "accept-class",
+  "reason": "unique class inside shared package com.google.android.gms.measurement"
+ },
+ {
+  "sdk": "firebase-analytics",
+  "prefix": "com.google.android.gms.measurement.AppMeasurementContentProvider",
+  "decision": "accept-class",
+  "reason": "unique class inside shared package com.google.android.gms.measurement"
+ },
+ {
+  "sdk": "firebase-analytics",
+  "prefix": "com.google.android.gms.measurement.AppMeasurementJobService",
+  "decision": "accept-class",
+  "reason": "unique class inside shared package com.google.android.gms.measurement"
+ },
+ {
+  "sdk": "firebase-analytics",
+  "prefix": "com.google.android.gms.measurement.AppMeasurementReceiver",
+  "decision": "accept-class",
+  "reason": "unique class inside shared package com.google.android.gms.measurement"
+ },
+ {
+  "sdk": "firebase-analytics",
+  "prefix": "com.google.android.gms.measurement.AppMeasurementService",
+  "decision": "accept-class",
+  "reason": "unique class inside shared package com.google.android.gms.measurement"
+ },
+ {
+  "sdk": "firebase-analytics",
+  "prefix": "com.google.android.gms.measurement.api",
+  "decision": "descend",
+  "reason": "shared with ads; trying narrower packages"
+ },
+ {
+  "sdk": "firebase-analytics",
+  "prefix": "com.google.android.gms.measurement.internal",
+  "decision": "descend",
+  "reason": "shared with ads; trying narrower packages"
+ },
+ {
+  "sdk": "firebase-analytics",
+  "prefix": "com.google.android.gms.measurement.internal.AppMeasurementDynamiteService",
+  "decision": "accept-class",
+  "reason": "unique class inside shared package com.google.android.gms.measurement.internal"
+ },
+ {
+  "sdk": "firebase-analytics",
+  "prefix": "com.google.android.gms.measurement.sdk",
+  "decision": "descend",
+  "reason": "shared with ads; trying narrower packages"
+ },
+ {
+  "sdk": "firebase-analytics",
+  "prefix": "com.google.android.gms.measurement.sdk.api",
+  "decision": "descend",
+  "reason": "shared with ads; trying narrower packages"
+ },
+ {
+  "sdk": "firebase-analytics",
+  "prefix": "com.google.android.gms.version",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "firebase-analytics",
+  "prefix": "com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "firebase-analytics",
+  "prefix": "com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar",
+  "decision": "accept-meta",
+  "reason": "meta-data key under SDK namespace, unique"
+ },
+ {
+  "sdk": "firebase-analytics",
+  "prefix": "com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads",
+  "decision": "descend",
+  "reason": "shared with analytics, sdk_applovin; trying narrower packages"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.AbstractAdRequestBuilder",
+  "decision": "accept-class",
+  "reason": "unique class inside shared package com.google.android.gms.ads"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.AdActivity",
+  "decision": "accept-class",
+  "reason": "unique class inside shared package com.google.android.gms.ads"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.AdError",
+  "decision": "accept-class",
+  "reason": "unique class inside shared package com.google.android.gms.ads"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.AdFormat",
+  "decision": "accept-class",
+  "reason": "unique class inside shared package com.google.android.gms.ads"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.AdInspectorError",
+  "decision": "accept-class",
+  "reason": "unique class inside shared package com.google.android.gms.ads"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.AdListener",
+  "decision": "accept-class",
+  "reason": "unique class inside shared package com.google.android.gms.ads"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.AdLoadCallback",
+  "decision": "accept-class",
+  "reason": "unique class inside shared package com.google.android.gms.ads"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.AdLoader",
+  "decision": "accept-class",
+  "reason": "unique class inside shared package com.google.android.gms.ads"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.AdRequest",
+  "decision": "accept-class",
+  "reason": "unique class inside shared package com.google.android.gms.ads"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.AdService",
+  "decision": "accept-class",
+  "reason": "unique class inside shared package com.google.android.gms.ads"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.AdSize",
+  "decision": "accept-class",
+  "reason": "unique class inside shared package com.google.android.gms.ads"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.AdValue",
+  "decision": "accept-class",
+  "reason": "unique class inside shared package com.google.android.gms.ads"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads",
+  "decision": "cap",
+  "reason": "24 further unique classes not listed (cap 12)"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.admanager",
+  "decision": "accept",
+  "reason": "unique to google-admob among 15 other reference APKs; 5 classes"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.appopen",
+  "decision": "reject",
+  "reason": "only 2 class(es); needs >=3"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.formats",
+  "decision": "accept",
+  "reason": "unique to google-admob among 15 other reference APKs; 17 classes"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.h5",
+  "decision": "accept",
+  "reason": "unique to google-admob among 15 other reference APKs; 3 classes"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.identifier",
+  "decision": "descend",
+  "reason": "shared with analytics, sdk_applovin; trying narrower packages"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.impl",
+  "decision": "reject",
+  "reason": "only 1 class(es); needs >=3"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.initialization",
+  "decision": "accept",
+  "reason": "unique to google-admob among 15 other reference APKs; 3 classes"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.internal",
+  "decision": "accept",
+  "reason": "unique to google-admob among 15 other reference APKs; 319 classes"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.interstitial",
+  "decision": "accept",
+  "reason": "unique to google-admob among 15 other reference APKs; 3 classes"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.mediation",
+  "decision": "accept",
+  "reason": "unique to google-admob among 15 other reference APKs; 53 classes"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.nativead",
+  "decision": "accept",
+  "reason": "unique to google-admob among 15 other reference APKs; 7 classes"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.nonagon",
+  "decision": "accept",
+  "reason": "unique to google-admob among 15 other reference APKs; 45 classes"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.preload",
+  "decision": "accept",
+  "reason": "unique to google-admob among 15 other reference APKs; 5 classes"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.query",
+  "decision": "reject",
+  "reason": "only 2 class(es); needs >=3"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.rewarded",
+  "decision": "accept",
+  "reason": "unique to google-admob among 15 other reference APKs; 7 classes"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.rewardedinterstitial",
+  "decision": "reject",
+  "reason": "only 2 class(es); needs >=3"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "androidx.work.WorkManagerInitializer",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.APPLICATION_ID",
+  "decision": "accept-meta",
+  "reason": "meta-data key under SDK namespace, unique"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.flag.OPTIMIZE_AD_LOADING",
+  "decision": "accept-meta",
+  "reason": "meta-data key under SDK namespace, unique"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.ads.flag.OPTIMIZE_INITIALIZATION",
+  "decision": "accept-meta",
+  "reason": "meta-data key under SDK namespace, unique"
+ },
+ {
+  "sdk": "google-admob",
+  "prefix": "com.google.android.gms.version",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "firebase-crashlytics",
+  "prefix": "com.google.firebase.crashlytics",
+  "decision": "accept",
+  "reason": "unique to firebase-crashlytics among 15 other reference APKs; 142 classes"
+ },
+ {
+  "sdk": "firebase-crashlytics",
+  "prefix": "backend:com.google.android.datatransport.cct.CctBackendFactory",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "firebase-crashlytics",
+  "prefix": "com.google.android.gms.version",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "firebase-crashlytics",
+  "prefix": "com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "firebase-crashlytics",
+  "prefix": "com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar",
+  "decision": "accept-meta",
+  "reason": "meta-data key under SDK namespace, unique"
+ },
+ {
+  "sdk": "firebase-crashlytics",
+  "prefix": "com.google.firebase.components:com.google.firebase.crashlytics.FirebaseCrashlyticsKtxRegistrar",
+  "decision": "accept-meta",
+  "reason": "meta-data key under SDK namespace, unique"
+ },
+ {
+  "sdk": "firebase-crashlytics",
+  "prefix": "com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "firebase-crashlytics",
+  "prefix": "com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "firebase-crashlytics",
+  "prefix": "com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "firebase-crashlytics",
+  "prefix": "com.google.firebase.components:com.google.firebase.sessions.FirebaseSessionsRegistrar",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "sentry",
+  "prefix": "io.sentry",
+  "decision": "accept",
+  "reason": "unique to sentry among 15 other reference APKs; 692 classes"
+ },
+ {
+  "sdk": "mixpanel",
+  "prefix": "com.mixpanel.android",
+  "decision": "accept",
+  "reason": "unique to mixpanel among 15 other reference APKs; 94 classes"
+ },
+ {
+  "sdk": "mixpanel",
+  "prefix": "androidx.lifecycle.ProcessLifecycleInitializer",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "mixpanel",
+  "prefix": "androidx.profileinstaller.ProfileInstallerInitializer",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "amplitude",
+  "prefix": "com.amplitude",
+  "decision": "accept",
+  "reason": "unique to amplitude among 15 other reference APKs; 317 classes"
+ },
+ {
+  "sdk": "amplitude",
+  "prefix": "androidx.lifecycle.ProcessLifecycleInitializer",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "amplitude",
+  "prefix": "androidx.profileinstaller.ProfileInstallerInitializer",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "appsflyer",
+  "prefix": "com.appsflyer",
+  "decision": "accept",
+  "reason": "unique to appsflyer among 15 other reference APKs; 310 classes"
+ },
+ {
+  "sdk": "appsflyer",
+  "prefix": "com.google.android.gms.version",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "adjust",
+  "prefix": "com.adjust.sdk",
+  "decision": "accept",
+  "reason": "unique to adjust among 15 other reference APKs; 238 classes"
+ },
+ {
+  "sdk": "facebook-sdk",
+  "prefix": "com.facebook",
+  "decision": "accept",
+  "reason": "unique to facebook-sdk among 15 other reference APKs; 221 classes"
+ },
+ {
+  "sdk": "onesignal",
+  "prefix": "com.onesignal",
+  "decision": "accept",
+  "reason": "unique to onesignal among 15 other reference APKs; 719 classes"
+ },
+ {
+  "sdk": "onesignal",
+  "prefix": "androidx.profileinstaller.ProfileInstallerInitializer",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "onesignal",
+  "prefix": "androidx.work.WorkManagerInitializer",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "onesignal",
+  "prefix": "backend:com.google.android.datatransport.cct.CctBackendFactory",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "onesignal",
+  "prefix": "com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "onesignal",
+  "prefix": "com.google.android.gms.version",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "onesignal",
+  "prefix": "com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "onesignal",
+  "prefix": "com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "onesignal",
+  "prefix": "com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "onesignal",
+  "prefix": "com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "onesignal",
+  "prefix": "com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "onesignal",
+  "prefix": "com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "onesignal",
+  "prefix": "com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "onesignal",
+  "prefix": "com.onesignal.core.internal.application.impl.ActivityLifecycleInitializer",
+  "decision": "accept-meta",
+  "reason": "meta-data key under SDK namespace, unique"
+ },
+ {
+  "sdk": "applovin",
+  "prefix": "com.applovin",
+  "decision": "accept",
+  "reason": "unique to applovin among 15 other reference APKs; 688 classes"
+ },
+ {
+  "sdk": "applovin",
+  "prefix": "com.google.android.gms.version",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "unity-ads",
+  "prefix": "com.unity3d.ads",
+  "decision": "accept",
+  "reason": "unique to unity-ads among 15 other reference APKs; 625 classes"
+ },
+ {
+  "sdk": "unity-ads",
+  "prefix": "com.unity3d.services",
+  "decision": "accept",
+  "reason": "unique to unity-ads among 15 other reference APKs; 188 classes"
+ },
+ {
+  "sdk": "unity-ads",
+  "prefix": "androidx.lifecycle.ProcessLifecycleInitializer",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "unity-ads",
+  "prefix": "androidx.profileinstaller.ProfileInstallerInitializer",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "unity-ads",
+  "prefix": "androidx.work.WorkManagerInitializer",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "unity-ads",
+  "prefix": "com.google.android.gms.version",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "unity-ads",
+  "prefix": "com.unity3d.services.core.configuration.AdsSdkInitializer",
+  "decision": "accept-meta",
+  "reason": "meta-data key under SDK namespace, unique"
+ },
+ {
+  "sdk": "stripe",
+  "prefix": "com.stripe.android",
+  "decision": "accept",
+  "reason": "unique to stripe among 15 other reference APKs; 4420 classes"
+ },
+ {
+  "sdk": "stripe",
+  "prefix": "aia-compat-api-min-version",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "stripe",
+  "prefix": "androidx.emoji2.text.EmojiCompatInitializer",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "stripe",
+  "prefix": "androidx.lifecycle.ProcessLifecycleInitializer",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "stripe",
+  "prefix": "androidx.profileinstaller.ProfileInstallerInitializer",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ },
+ {
+  "sdk": "stripe",
+  "prefix": "com.google.android.gms.version",
+  "decision": "reject-meta",
+  "reason": "not under SDK namespace or shared"
+ }
+]

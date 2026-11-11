@@ -1,0 +1,40 @@
+{
+ "module": "sdk_mixpanel",
+ "packageName": "fx.sdkmixpanel",
+ "minSdk": 26,
+ "targetSdk": 35,
+ "debuggable": true,
+ "allowBackup": false,
+ "cleartextAllowed": false,
+ "permissions": [
+  "android.permission.INTERNET",
+  "fx.sdkmixpanel.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+ ],
+ "components": [
+  {
+   "kind": "activity",
+   "name": "fx.sdkmixpanel.MainActivity",
+   "exported": true,
+   "permission": null,
+   "isLauncher": true
+  },
+  {
+   "kind": "provider",
+   "name": "androidx.startup.InitializationProvider",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "receiver",
+   "name": "androidx.profileinstaller.ProfileInstallReceiver",
+   "exported": true,
+   "permission": "android.permission.DUMP",
+   "isLauncher": false
+  }
+ ],
+ "trackerIds": [
+  "mixpanel"
+ ],
+ "sourceEvidenceId": "ev_dec43181f062d18095873b76f7406d53e81381575bf0b7691fc9bb7cfa3ffbcd"
+}

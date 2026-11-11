@@ -1,0 +1,510 @@
+{
+ "schemaVersion": 1,
+ "dataVersion": 1,
+ "generatedBy": {
+  "tool": "signature-pipeline",
+  "rea": "see engine",
+  "engine": {
+   "name": "jadx-headless-mcp",
+   "version": "0.7.1",
+   "artifactSha256": "6e5eacf500b64292bfb73c49797c1958f6ee44646e43e868039ae7feb573ff75",
+   "sourceRevision": "5844800a486d2248fa949b74c9896285f5b54de2"
+  }
+ },
+ "rules": {
+  "minSegments": 2,
+  "minClasses": 3,
+  "matching": "class === prefix || class startsWith prefix + '.'",
+  "denylist": [
+   "java",
+   "javax",
+   "kotlin",
+   "kotlinx",
+   "androidx",
+   "android",
+   "okhttp3",
+   "okio",
+   "retrofit2",
+   "com.google.android.gms.common",
+   "com.google.android.gms.tasks",
+   "com.google.android.gms.base",
+   "com.google.common",
+   "com.google.gson",
+   "com.google.protobuf",
+   "org.jetbrains",
+   "org.intellij",
+   "org.json",
+   "org.slf4j",
+   "dagger",
+   "javax.inject",
+   "_COROUTINE"
+  ]
+ },
+ "cleanReferences": [
+  {
+   "name": "clean",
+   "sha256": "bb0d50f89f23b796550a3073cef4989063ea6e001f4fc0fdcab82c2434c722db"
+  },
+  {
+   "name": "clean2",
+   "sha256": "70bee74e3422570a062f4171ad7c791b4a9967c9904b9df94efa8b8964aafa25"
+  },
+  {
+   "name": "risky",
+   "sha256": "5769bdeeb582ef4d49c2a5fc2ec5cd355fb708a5d394a637d5e47bea8c84d536"
+  }
+ ],
+ "trackers": [
+  {
+   "id": "adjust",
+   "name": "Adjust",
+   "vendor": "Adjust",
+   "category": "attribution",
+   "prefixes": [
+    "com.adjust.sdk"
+   ],
+   "components": [
+    "com.adjust.sdk.SystemLifecycleContentProvider"
+   ],
+   "metaKeys": [],
+   "confidence": "high",
+   "sourceEvidenceIds": [
+    "ev_81bdbce419587ec08505ae7d6046c93977a82e6a8a83923852e3a522ee9c5d27",
+    "ev_7803ceea31375a7683ececdadca5ebc8602618c1a9c9d1ac37ad114662d44954"
+   ],
+   "sdkVersionsSeen": [
+    "5.8.1"
+   ],
+   "referenceApk": {
+    "name": "sdk_adjust",
+    "sha256": "981702c51cc4eba0ed8fa3f1f0e9c77bfc9305f2227d58369bc49aa317bb331f"
+   },
+   "dependency": "com.adjust.sdk:adjust-android:5.8.1"
+  },
+  {
+   "id": "amplitude",
+   "name": "Amplitude",
+   "vendor": "Amplitude",
+   "category": "analytics",
+   "prefixes": [
+    "com.amplitude"
+   ],
+   "components": [],
+   "metaKeys": [],
+   "confidence": "high",
+   "sourceEvidenceIds": [
+    "ev_9e736eca065510cd2b8d8781d2613f2abc4437160ac3984f47f8482bea23decc",
+    "ev_6c0ab0dc1c9a083b9d830b0050163670a53b718273d8ca4cd1754819fe91aed3"
+   ],
+   "sdkVersionsSeen": [
+    "1.37.1"
+   ],
+   "referenceApk": {
+    "name": "sdk_amplitude",
+    "sha256": "f10c12c755fd319b2be61789d2cf09d73407920cb520ec9f2f25e627ff1667d8"
+   },
+   "dependency": "com.amplitude:analytics-android:1.37.1"
+  },
+  {
+   "id": "applovin",
+   "name": "AppLovin",
+   "vendor": "AppLovin",
+   "category": "ads",
+   "prefixes": [
+    "com.applovin"
+   ],
+   "components": [
+    "com.applovin.adview.AppLovinFullscreenActivity",
+    "com.applovin.adview.AppLovinFullscreenImmersiveActivity",
+    "com.applovin.creative.MaxCreativeDebuggerActivity",
+    "com.applovin.creative.MaxCreativeDebuggerDisplayedAdActivity",
+    "com.applovin.impl.adview.activity.AppRestartDuringAdDetectionService",
+    "com.applovin.impl.adview.activity.FullscreenAdService",
+    "com.applovin.mediation.MaxDebuggerActivity",
+    "com.applovin.mediation.MaxDebuggerAdUnitDetailActivity",
+    "com.applovin.mediation.MaxDebuggerAdUnitWaterfallsListActivity",
+    "com.applovin.mediation.MaxDebuggerAdUnitsListActivity",
+    "com.applovin.mediation.MaxDebuggerAxonEventsListActivity",
+    "com.applovin.mediation.MaxDebuggerCmpNetworksListActivity",
+    "com.applovin.mediation.MaxDebuggerDetailActivity",
+    "com.applovin.mediation.MaxDebuggerMultiAdActivity",
+    "com.applovin.mediation.MaxDebuggerTcfConsentStatusesListActivity",
+    "com.applovin.mediation.MaxDebuggerTcfInfoListActivity",
+    "com.applovin.mediation.MaxDebuggerTcfStringActivity",
+    "com.applovin.mediation.MaxDebuggerTestLiveNetworkActivity",
+    "com.applovin.mediation.MaxDebuggerTestModeNetworkActivity",
+    "com.applovin.mediation.MaxDebuggerUnifiedFlowActivity",
+    "com.applovin.mediation.MaxDebuggerWaterfallSegmentsActivity",
+    "com.applovin.sdk.AppLovinInitProvider",
+    "com.applovin.sdk.AppLovinWebViewActivity"
+   ],
+   "metaKeys": [],
+   "confidence": "high",
+   "sourceEvidenceIds": [
+    "ev_eb82419d54f461a5a9c34d6b13c5aa7c0d696e15fea7479e8c31601f6434619a",
+    "ev_e36acc590f9dc5a76b91bb14607a36c23d5346a77b8c720dde7b43f3bbc8156b"
+   ],
+   "sdkVersionsSeen": [
+    "13.7.0"
+   ],
+   "referenceApk": {
+    "name": "sdk_applovin",
+    "sha256": "ae61596e424cafce2fa79839ebe7825b6b3e4023079921e787a941b343c8ef51"
+   },
+   "dependency": "com.applovin:applovin-sdk:13.7.0"
+  },
+  {
+   "id": "appsflyer",
+   "name": "AppsFlyer",
+   "vendor": "AppsFlyer",
+   "category": "attribution",
+   "prefixes": [
+    "com.appsflyer"
+   ],
+   "components": [],
+   "metaKeys": [],
+   "confidence": "high",
+   "sourceEvidenceIds": [
+    "ev_0f5355fe16c3b84ca9efa556c94af31295febe7516ef37fadc60b93ea35b54ef",
+    "ev_ea233cca426b0118acf22badab8c0e0f27884b716d4c53067ea28228bdaa56eb"
+   ],
+   "sdkVersionsSeen": [
+    "7.0.4"
+   ],
+   "referenceApk": {
+    "name": "sdk_appsflyer",
+    "sha256": "c6fe94a7d2df811cc45691d5ca2558b758fa9e2755240fcfe0514f4f6d7d5e44"
+   },
+   "dependency": "com.appsflyer:af-android-sdk:7.0.4"
+  },
+  {
+   "id": "facebook-sdk",
+   "name": "Facebook SDK",
+   "vendor": "Meta",
+   "category": "social",
+   "prefixes": [
+    "com.facebook"
+   ],
+   "components": [
+    "com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver",
+    "com.facebook.CurrentAccessTokenExpirationBroadcastReceiver",
+    "com.facebook.internal.FacebookInitProvider"
+   ],
+   "metaKeys": [],
+   "confidence": "high",
+   "sourceEvidenceIds": [
+    "ev_f03703bf7258c44af20d5f0a8dc87eb657ec938bd64943c0e58c529289fbbe55",
+    "ev_b85b05b6721d74ba845483a4911e49d1e6cd78f752f44f3a54096104ef50f3da"
+   ],
+   "sdkVersionsSeen": [
+    "19.0.1"
+   ],
+   "referenceApk": {
+    "name": "sdk_facebook",
+    "sha256": "2bdd49f1d5d1d951a4465428e64b6f6506a8ed8304ebf926bd52845f553c5cb5"
+   },
+   "dependency": "com.facebook.android:facebook-core:19.0.1"
+  },
+  {
+   "id": "firebase-analytics",
+   "name": "Firebase Analytics",
+   "vendor": "Google",
+   "category": "analytics",
+   "prefixes": [
+    "com.google.android.gms.measurement.AppMeasurement",
+    "com.google.android.gms.measurement.AppMeasurementContentProvider",
+    "com.google.android.gms.measurement.AppMeasurementJobService",
+    "com.google.android.gms.measurement.AppMeasurementReceiver",
+    "com.google.android.gms.measurement.AppMeasurementService",
+    "com.google.android.gms.measurement.internal.AppMeasurementDynamiteService",
+    "com.google.firebase.analytics.AnalyticsKt",
+    "com.google.firebase.analytics.ConsentBuilder",
+    "com.google.firebase.analytics.FirebaseAnalytics",
+    "com.google.firebase.analytics.GoogleAnalyticsServerPreviewActivity",
+    "com.google.firebase.analytics.ParametersBuilder",
+    "com.google.firebase.analytics.connector.AnalyticsConnectorImpl",
+    "com.google.firebase.analytics.connector.internal"
+   ],
+   "components": [
+    "com.google.android.gms.measurement.AppMeasurementJobService",
+    "com.google.android.gms.measurement.AppMeasurementReceiver",
+    "com.google.android.gms.measurement.AppMeasurementService"
+   ],
+   "metaKeys": [
+    "com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+   ],
+   "confidence": "high",
+   "sourceEvidenceIds": [
+    "ev_38e2d198bfa304dcdc03efd7707ffa16fbc23abc55adf6dfd0d8597a8225c29e",
+    "ev_8b88544aa7f21b9cd86c470c643900e0823c2969c84159d2840d73b9c02f4510"
+   ],
+   "sdkVersionsSeen": [
+    "24.0.0"
+   ],
+   "referenceApk": {
+    "name": "analytics",
+    "sha256": "fdcba85d591b312b3b539e689e696562a4120ac56b92bf88e43f626e72dd94b4"
+   },
+   "dependency": "com.google.firebase:firebase-analytics:24.0.0"
+  },
+  {
+   "id": "firebase-crashlytics",
+   "name": "Firebase Crashlytics",
+   "vendor": "Google",
+   "category": "crash_reporting",
+   "prefixes": [
+    "com.google.firebase.crashlytics"
+   ],
+   "components": [],
+   "metaKeys": [
+    "com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar",
+    "com.google.firebase.components:com.google.firebase.crashlytics.FirebaseCrashlyticsKtxRegistrar"
+   ],
+   "confidence": "high",
+   "sourceEvidenceIds": [
+    "ev_390fcc10cc53b6929e389eeb9c81526d59db277787790f2db853e6467b20db65",
+    "ev_9d7275a8ff996b9ffbd0ca14b73c19958a130f34da250bccd7577700e5eeaa63"
+   ],
+   "sdkVersionsSeen": [
+    "21.0.1"
+   ],
+   "referenceApk": {
+    "name": "sdk_crashlytics",
+    "sha256": "4c6f07bb89c8baf27a5fdb14149c72ebe748b7596a3ee6b32bc46963120639dc"
+   },
+   "dependency": "com.google.firebase:firebase-crashlytics:21.0.1"
+  },
+  {
+   "id": "google-admob",
+   "name": "Google AdMob",
+   "vendor": "Google",
+   "category": "ads",
+   "prefixes": [
+    "com.google.android.gms.ads.AbstractAdRequestBuilder",
+    "com.google.android.gms.ads.AdActivity",
+    "com.google.android.gms.ads.AdError",
+    "com.google.android.gms.ads.AdFormat",
+    "com.google.android.gms.ads.AdInspectorError",
+    "com.google.android.gms.ads.AdListener",
+    "com.google.android.gms.ads.AdLoadCallback",
+    "com.google.android.gms.ads.AdLoader",
+    "com.google.android.gms.ads.AdRequest",
+    "com.google.android.gms.ads.AdService",
+    "com.google.android.gms.ads.AdSize",
+    "com.google.android.gms.ads.AdValue",
+    "com.google.android.gms.ads.admanager",
+    "com.google.android.gms.ads.formats",
+    "com.google.android.gms.ads.h5",
+    "com.google.android.gms.ads.initialization",
+    "com.google.android.gms.ads.internal",
+    "com.google.android.gms.ads.interstitial",
+    "com.google.android.gms.ads.mediation",
+    "com.google.android.gms.ads.nativead",
+    "com.google.android.gms.ads.nonagon",
+    "com.google.android.gms.ads.preload",
+    "com.google.android.gms.ads.rewarded"
+   ],
+   "components": [
+    "com.google.android.gms.ads.AdActivity",
+    "com.google.android.gms.ads.AdService"
+   ],
+   "metaKeys": [
+    "com.google.android.gms.ads.APPLICATION_ID",
+    "com.google.android.gms.ads.flag.OPTIMIZE_AD_LOADING",
+    "com.google.android.gms.ads.flag.OPTIMIZE_INITIALIZATION"
+   ],
+   "confidence": "high",
+   "sourceEvidenceIds": [
+    "ev_1a651a3e720dcdc17ad9c003d84ea35712324e62d84df70ac15e00f531214576",
+    "ev_4cbf95ea35306383ef5c6de054fab1ee7fe29736283d2ebf1f926e7b15f99396"
+   ],
+   "sdkVersionsSeen": [
+    "25.5.0"
+   ],
+   "referenceApk": {
+    "name": "ads",
+    "sha256": "cdbb90d8ef2745f918f0d3ce8d69ded6747486d1e24ba5b0f1592c51951e3422"
+   },
+   "dependency": "com.google.android.gms:play-services-ads:25.5.0"
+  },
+  {
+   "id": "mixpanel",
+   "name": "Mixpanel",
+   "vendor": "Mixpanel",
+   "category": "analytics",
+   "prefixes": [
+    "com.mixpanel.android"
+   ],
+   "components": [],
+   "metaKeys": [],
+   "confidence": "high",
+   "sourceEvidenceIds": [
+    "ev_dec43181f062d18095873b76f7406d53e81381575bf0b7691fc9bb7cfa3ffbcd",
+    "ev_49f22fd8b357820410ac7dd498e929bd3083b4b9c7e64248fbccef464d78f803"
+   ],
+   "sdkVersionsSeen": [
+    "8.12.0"
+   ],
+   "referenceApk": {
+    "name": "sdk_mixpanel",
+    "sha256": "d52ad5b338e3a41cdc53ab7830e71b80158d32808284eeb0d2488164bc03a6d4"
+   },
+   "dependency": "com.mixpanel.android:mixpanel-android:8.12.0"
+  },
+  {
+   "id": "onesignal",
+   "name": "OneSignal",
+   "vendor": "OneSignal",
+   "category": "messaging",
+   "prefixes": [
+    "com.onesignal"
+   ],
+   "components": [
+    "com.onesignal.NotificationOpenedActivityHMS",
+    "com.onesignal.SyncJobService",
+    "com.onesignal.core.activities.PermissionsActivity",
+    "com.onesignal.core.services.SyncJobService",
+    "com.onesignal.notifications.activities.NotificationOpenedActivity",
+    "com.onesignal.notifications.activities.NotificationOpenedActivityAndroid22AndOlder",
+    "com.onesignal.notifications.receivers.BootUpReceiver",
+    "com.onesignal.notifications.receivers.FCMBroadcastReceiver",
+    "com.onesignal.notifications.receivers.NotificationDismissReceiver",
+    "com.onesignal.notifications.receivers.UpgradeReceiver",
+    "com.onesignal.notifications.services.HmsMessageServiceOneSignal"
+   ],
+   "metaKeys": [
+    "com.onesignal.core.internal.application.impl.ActivityLifecycleInitializer"
+   ],
+   "confidence": "high",
+   "sourceEvidenceIds": [
+    "ev_4d03782b2528df40537d44085a57e772864372ec1f5c2ffd40b64ca32f02f5fc",
+    "ev_968944a19160b93e1471baff4499631584ca1ca4af0a7e4d5c5867619c1f96e1"
+   ],
+   "sdkVersionsSeen": [
+    "5.11.0"
+   ],
+   "referenceApk": {
+    "name": "sdk_onesignal",
+    "sha256": "bb9f0a7050503c864fb70e65010a2f0369190213acb68839cc521dc85e50ac68"
+   },
+   "dependency": "com.onesignal:OneSignal:5.11.0"
+  },
+  {
+   "id": "sentry",
+   "name": "Sentry",
+   "vendor": "Sentry",
+   "category": "crash_reporting",
+   "prefixes": [
+    "io.sentry"
+   ],
+   "components": [
+    "io.sentry.android.core.SentryInitProvider",
+    "io.sentry.android.core.SentryPerformanceProvider",
+    "io.sentry.ndk.SentryNdkPreloadProvider"
+   ],
+   "metaKeys": [],
+   "confidence": "high",
+   "sourceEvidenceIds": [
+    "ev_70442ea0c5bb4efaa8fda5aef3918a06e4b7a116c143aefafa68c51ab0ed1587",
+    "ev_f0cf65c86e802e78bf8e8881b6ce59a126029f5d5e7d104a8df014cfd5bbb048"
+   ],
+   "sdkVersionsSeen": [
+    "8.63.0"
+   ],
+   "referenceApk": {
+    "name": "sdk_sentry",
+    "sha256": "99fd853cdc37d42b1a91b7da0193a147068d0bb370c13f663cdb5482c3646031"
+   },
+   "dependency": "io.sentry:sentry-android:8.63.0"
+  },
+  {
+   "id": "stripe",
+   "name": "Stripe",
+   "vendor": "Stripe",
+   "category": "payments",
+   "prefixes": [
+    "com.stripe.android"
+   ],
+   "components": [
+    "com.stripe.android.attestation.AttestationActivity",
+    "com.stripe.android.challenge.confirmation.IntentConfirmationChallengeActivity",
+    "com.stripe.android.challenge.passive.PassiveChallengeActivity",
+    "com.stripe.android.challenge.passive.warmer.activity.PassiveChallengeWarmerActivity",
+    "com.stripe.android.common.nfcscan.NfcScanningActivity",
+    "com.stripe.android.common.taptoadd.TapToAddActivity",
+    "com.stripe.android.customersheet.CustomerSheetActivity",
+    "com.stripe.android.financialconnections.lite.FinancialConnectionsSheetLiteActivity",
+    "com.stripe.android.financialconnections.lite.FinancialConnectionsSheetLiteRedirectActivity",
+    "com.stripe.android.googlepaylauncher.GooglePayLauncherActivity",
+    "com.stripe.android.googlepaylauncher.GooglePayPaymentMethodLauncherActivity",
+    "com.stripe.android.googlepaylauncher.callback.StripeGooglePayPaymentDataCallbacksService",
+    "com.stripe.android.link.LinkActivity",
+    "com.stripe.android.link.LinkForegroundActivity",
+    "com.stripe.android.link.LinkRedirectHandlerActivity",
+    "com.stripe.android.paymentelement.confirmation.cpms.CustomPaymentMethodProxyActivity",
+    "com.stripe.android.paymentelement.embedded.sheet.EmbeddedSheetActivity",
+    "com.stripe.android.payments.StripeBrowserLauncherActivity",
+    "com.stripe.android.payments.StripeBrowserProxyReturnActivity",
+    "com.stripe.android.payments.bankaccount.ui.CollectBankAccountActivity",
+    "com.stripe.android.payments.core.authentication.threeds2.Stripe3ds2TransactionActivity",
+    "com.stripe.android.payments.paymentlauncher.PaymentLauncherConfirmationActivity",
+    "com.stripe.android.paymentsheet.ExternalPaymentMethodProxyActivity",
+    "com.stripe.android.paymentsheet.PaymentOptionsActivity",
+    "com.stripe.android.paymentsheet.PaymentSheetActivity",
+    "com.stripe.android.paymentsheet.addresselement.AddressElementActivity",
+    "com.stripe.android.paymentsheet.addresselement.AutocompleteActivity",
+    "com.stripe.android.paymentsheet.paymentdatacollection.bacs.BacsMandateConfirmationActivity",
+    "com.stripe.android.paymentsheet.paymentdatacollection.cvcrecollection.CvcRecollectionActivity",
+    "com.stripe.android.paymentsheet.paymentdatacollection.polling.PollingActivity",
+    "com.stripe.android.paymentsheet.ui.SepaMandateActivity",
+    "com.stripe.android.stripe3ds2.views.ChallengeActivity",
+    "com.stripe.android.view.PaymentAuthWebViewActivity",
+    "com.stripe.android.view.PaymentRelayActivity"
+   ],
+   "metaKeys": [],
+   "confidence": "high",
+   "sourceEvidenceIds": [
+    "ev_3c124251a9aac882588ee3c9d563891f4f8cca7207f416ae1b7b61c786568dde",
+    "ev_67f4d9ee7b1c9f6f834c662d5af7ada8732971da009a779f3abaadecd1dac09b"
+   ],
+   "sdkVersionsSeen": [
+    "23.26.0"
+   ],
+   "referenceApk": {
+    "name": "sdk_stripe",
+    "sha256": "cd9fb86f518c5c7373944100bbbeeff23c7aadbd187db75f2f4038b6e5183454"
+   },
+   "dependency": "com.stripe:stripe-android:23.26.0"
+  },
+  {
+   "id": "unity-ads",
+   "name": "Unity Ads",
+   "vendor": "Unity",
+   "category": "ads",
+   "prefixes": [
+    "com.unity3d.ads",
+    "com.unity3d.services"
+   ],
+   "components": [
+    "com.unity3d.ads.adplayer.AdTaskRemovalDetectionService",
+    "com.unity3d.ads.adplayer.FullScreenWebViewDisplay"
+   ],
+   "metaKeys": [
+    "com.unity3d.services.core.configuration.AdsSdkInitializer"
+   ],
+   "confidence": "high",
+   "sourceEvidenceIds": [
+    "ev_f1c46dc5fc3b221c9af6f51131205525dc5e5bdae2a0e793fa88de82b7897dcb",
+    "ev_a1cd36f6b0f55081fc6b46984245d8714818d93ae6f8bc9d425a46f61724d973"
+   ],
+   "sdkVersionsSeen": [
+    "4.21.0"
+   ],
+   "referenceApk": {
+    "name": "sdk_unityads",
+    "sha256": "54f1d3b9e32a6e2cb7f4ffc2c25eb32e716c11d424f360934bebc980a5428f2e"
+   },
+   "dependency": "com.unity3d.ads:unity-ads:4.21.0"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "module": "sdk_adjust",
+ "packageName": "fx.sdkadjust",
+ "minSdk": 26,
+ "targetSdk": 35,
+ "debuggable": true,
+ "allowBackup": false,
+ "cleartextAllowed": false,
+ "permissions": [
+  "android.permission.INTERNET",
+  "com.google.android.gms.permission.AD_ID"
+ ],
+ "components": [
+  {
+   "kind": "activity",
+   "name": "fx.sdkadjust.MainActivity",
+   "exported": true,
+   "permission": null,
+   "isLauncher": true
+  },
+  {
+   "kind": "provider",
+   "name": "com.adjust.sdk.SystemLifecycleContentProvider",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  }
+ ],
+ "trackerIds": [
+  "adjust"
+ ],
+ "sourceEvidenceId": "ev_81bdbce419587ec08505ae7d6046c93977a82e6a8a83923852e3a522ee9c5d27"
+}

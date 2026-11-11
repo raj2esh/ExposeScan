@@ -1,0 +1,152 @@
+{
+ "module": "sdk_unityads",
+ "packageName": "fx.sdkunityads",
+ "minSdk": 26,
+ "targetSdk": 35,
+ "debuggable": true,
+ "allowBackup": false,
+ "cleartextAllowed": false,
+ "permissions": [
+  "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+  "android.permission.ACCESS_ADSERVICES_TOPICS",
+  "android.permission.ACCESS_NETWORK_STATE",
+  "android.permission.FOREGROUND_SERVICE",
+  "android.permission.INTERNET",
+  "android.permission.RECEIVE_BOOT_COMPLETED",
+  "android.permission.WAKE_LOCK",
+  "com.google.android.gms.permission.AD_ID",
+  "fx.sdkunityads.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+ ],
+ "components": [
+  {
+   "kind": "activity",
+   "name": "com.google.android.gms.common.api.GoogleApiActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.unity3d.ads.adplayer.FullScreenWebViewDisplay",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "fx.sdkunityads.MainActivity",
+   "exported": true,
+   "permission": null,
+   "isLauncher": true
+  },
+  {
+   "kind": "provider",
+   "name": "androidx.startup.InitializationProvider",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "receiver",
+   "name": "androidx.profileinstaller.ProfileInstallReceiver",
+   "exported": true,
+   "permission": "android.permission.DUMP",
+   "isLauncher": false
+  },
+  {
+   "kind": "receiver",
+   "name": "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "receiver",
+   "name": "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "receiver",
+   "name": "androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "receiver",
+   "name": "androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "receiver",
+   "name": "androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "receiver",
+   "name": "androidx.work.impl.background.systemalarm.RescheduleReceiver",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "receiver",
+   "name": "androidx.work.impl.diagnostics.DiagnosticsReceiver",
+   "exported": true,
+   "permission": "android.permission.DUMP",
+   "isLauncher": false
+  },
+  {
+   "kind": "receiver",
+   "name": "androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "service",
+   "name": "androidx.room.MultiInstanceInvalidationService",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "service",
+   "name": "androidx.work.impl.background.systemalarm.SystemAlarmService",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "service",
+   "name": "androidx.work.impl.background.systemjob.SystemJobService",
+   "exported": true,
+   "permission": "android.permission.BIND_JOB_SERVICE",
+   "isLauncher": false
+  },
+  {
+   "kind": "service",
+   "name": "androidx.work.impl.foreground.SystemForegroundService",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "service",
+   "name": "com.unity3d.ads.adplayer.AdTaskRemovalDetectionService",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  }
+ ],
+ "trackerIds": [
+  "unity-ads"
+ ],
+ "sourceEvidenceId": "ev_f1c46dc5fc3b221c9af6f51131205525dc5e5bdae2a0e793fa88de82b7897dcb"
+}

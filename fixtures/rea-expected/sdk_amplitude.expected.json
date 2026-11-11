@@ -1,0 +1,39 @@
+{
+ "module": "sdk_amplitude",
+ "packageName": "fx.sdkamplitude",
+ "minSdk": 26,
+ "targetSdk": 35,
+ "debuggable": true,
+ "allowBackup": false,
+ "cleartextAllowed": false,
+ "permissions": [
+  "fx.sdkamplitude.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+ ],
+ "components": [
+  {
+   "kind": "activity",
+   "name": "fx.sdkamplitude.MainActivity",
+   "exported": true,
+   "permission": null,
+   "isLauncher": true
+  },
+  {
+   "kind": "provider",
+   "name": "androidx.startup.InitializationProvider",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "receiver",
+   "name": "androidx.profileinstaller.ProfileInstallReceiver",
+   "exported": true,
+   "permission": "android.permission.DUMP",
+   "isLauncher": false
+  }
+ ],
+ "trackerIds": [
+  "amplitude"
+ ],
+ "sourceEvidenceId": "ev_9e736eca065510cd2b8d8781d2613f2abc4437160ac3984f47f8482bea23decc"
+}

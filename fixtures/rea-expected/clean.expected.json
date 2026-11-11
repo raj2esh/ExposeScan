@@ -1,0 +1,21 @@
+{
+ "module": "clean",
+ "packageName": "fx.clean",
+ "minSdk": 26,
+ "targetSdk": 35,
+ "debuggable": true,
+ "allowBackup": false,
+ "cleartextAllowed": false,
+ "permissions": [],
+ "components": [
+  {
+   "kind": "activity",
+   "name": "fx.clean.MainActivity",
+   "exported": true,
+   "permission": null,
+   "isLauncher": true
+  }
+ ],
+ "trackerIds": [],
+ "sourceEvidenceId": "ev_5a4ec29acff1c30a1e349a0e1ef6b40518fb469a3db27ecd09c9488e91d866da"
+}

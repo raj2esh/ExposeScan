@@ -1,0 +1,68 @@
+{
+ "module": "sdk_crashlytics",
+ "packageName": "fx.sdkcrashlytics",
+ "minSdk": 26,
+ "targetSdk": 35,
+ "debuggable": true,
+ "allowBackup": false,
+ "cleartextAllowed": false,
+ "permissions": [
+  "android.permission.ACCESS_NETWORK_STATE",
+  "android.permission.INTERNET"
+ ],
+ "components": [
+  {
+   "kind": "activity",
+   "name": "fx.sdkcrashlytics.MainActivity",
+   "exported": true,
+   "permission": null,
+   "isLauncher": true
+  },
+  {
+   "kind": "provider",
+   "name": "com.google.firebase.provider.FirebaseInitProvider",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "receiver",
+   "name": "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "service",
+   "name": "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "service",
+   "name": "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+   "exported": false,
+   "permission": "android.permission.BIND_JOB_SERVICE",
+   "isLauncher": false
+  },
+  {
+   "kind": "service",
+   "name": "com.google.firebase.components.ComponentDiscoveryService",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "service",
+   "name": "com.google.firebase.sessions.SessionLifecycleService",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  }
+ ],
+ "trackerIds": [
+  "firebase-crashlytics"
+ ],
+ "sourceEvidenceId": "ev_390fcc10cc53b6929e389eeb9c81526d59db277787790f2db853e6467b20db65"
+}

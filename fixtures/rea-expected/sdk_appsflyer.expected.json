@@ -1,0 +1,35 @@
+{
+ "module": "sdk_appsflyer",
+ "packageName": "fx.sdkappsflyer",
+ "minSdk": 26,
+ "targetSdk": 35,
+ "debuggable": true,
+ "allowBackup": false,
+ "cleartextAllowed": false,
+ "permissions": [
+  "android.permission.ACCESS_NETWORK_STATE",
+  "android.permission.INTERNET",
+  "com.google.android.gms.permission.AD_ID",
+  "com.samsung.android.mapsagent.permission.READ_APP_INFO"
+ ],
+ "components": [
+  {
+   "kind": "activity",
+   "name": "com.google.android.play.core.common.PlayCoreDialogWrapperActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "fx.sdkappsflyer.MainActivity",
+   "exported": true,
+   "permission": null,
+   "isLauncher": true
+  }
+ ],
+ "trackerIds": [
+  "appsflyer"
+ ],
+ "sourceEvidenceId": "ev_0f5355fe16c3b84ca9efa556c94af31295febe7516ef37fadc60b93ea35b54ef"
+}

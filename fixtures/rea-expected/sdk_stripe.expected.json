@@ -1,0 +1,295 @@
+{
+ "module": "sdk_stripe",
+ "packageName": "fx.sdkstripe",
+ "minSdk": 26,
+ "targetSdk": 35,
+ "debuggable": true,
+ "allowBackup": false,
+ "cleartextAllowed": false,
+ "permissions": [
+  "android.permission.ACCESS_NETWORK_STATE",
+  "android.permission.INTERNET",
+  "android.permission.NFC",
+  "android.permission.VIBRATE",
+  "fx.sdkstripe.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+ ],
+ "components": [
+  {
+   "kind": "activity",
+   "name": "com.google.android.gms.common.api.GoogleApiActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.google.android.play.core.common.PlayCoreDialogWrapperActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.attestation.AttestationActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.challenge.confirmation.IntentConfirmationChallengeActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.challenge.passive.PassiveChallengeActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.challenge.passive.warmer.activity.PassiveChallengeWarmerActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.common.nfcscan.NfcScanningActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.common.taptoadd.TapToAddActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.customersheet.CustomerSheetActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.financialconnections.lite.FinancialConnectionsSheetLiteActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.financialconnections.lite.FinancialConnectionsSheetLiteRedirectActivity",
+   "exported": true,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.googlepaylauncher.GooglePayLauncherActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.googlepaylauncher.GooglePayPaymentMethodLauncherActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.link.LinkActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.link.LinkForegroundActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.link.LinkRedirectHandlerActivity",
+   "exported": true,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.paymentelement.confirmation.cpms.CustomPaymentMethodProxyActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.paymentelement.embedded.sheet.EmbeddedSheetActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.payments.bankaccount.ui.CollectBankAccountActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.payments.core.authentication.threeds2.Stripe3ds2TransactionActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.payments.paymentlauncher.PaymentLauncherConfirmationActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.payments.StripeBrowserLauncherActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.payments.StripeBrowserProxyReturnActivity",
+   "exported": true,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.paymentsheet.addresselement.AddressElementActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.paymentsheet.addresselement.AutocompleteActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.paymentsheet.ExternalPaymentMethodProxyActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.paymentsheet.paymentdatacollection.bacs.BacsMandateConfirmationActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.paymentsheet.paymentdatacollection.cvcrecollection.CvcRecollectionActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.paymentsheet.paymentdatacollection.polling.PollingActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.paymentsheet.PaymentOptionsActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.paymentsheet.PaymentSheetActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.paymentsheet.ui.SepaMandateActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.stripe3ds2.views.ChallengeActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.view.PaymentAuthWebViewActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.stripe.android.view.PaymentRelayActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "fx.sdkstripe.MainActivity",
+   "exported": true,
+   "permission": null,
+   "isLauncher": true
+  },
+  {
+   "kind": "provider",
+   "name": "androidx.startup.InitializationProvider",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "receiver",
+   "name": "androidx.profileinstaller.ProfileInstallReceiver",
+   "exported": true,
+   "permission": "android.permission.DUMP",
+   "isLauncher": false
+  },
+  {
+   "kind": "service",
+   "name": "com.stripe.android.googlepaylauncher.callback.StripeGooglePayPaymentDataCallbacksService",
+   "exported": true,
+   "permission": "com.google.android.gms.permission.BIND_PAYMENTS_CALLBACK_SERVICE",
+   "isLauncher": false
+  }
+ ],
+ "trackerIds": [
+  "stripe"
+ ],
+ "sourceEvidenceId": "ev_3c124251a9aac882588ee3c9d563891f4f8cca7207f416ae1b7b61c786568dde"
+}

@@ -1,0 +1,73 @@
+{
+ "module": "risky",
+ "packageName": "fx.risky",
+ "minSdk": 26,
+ "targetSdk": 35,
+ "debuggable": true,
+ "allowBackup": true,
+ "cleartextAllowed": true,
+ "permissions": [
+  "android.permission.ACCESS_FINE_LOCATION",
+  "android.permission.CAMERA",
+  "android.permission.INTERNET",
+  "android.permission.PACKAGE_USAGE_STATS",
+  "android.permission.READ_CONTACTS",
+  "android.permission.READ_SMS",
+  "android.permission.RECORD_AUDIO",
+  "android.permission.REQUEST_INSTALL_PACKAGES",
+  "android.permission.SYSTEM_ALERT_WINDOW"
+ ],
+ "components": [
+  {
+   "kind": "activity",
+   "name": "fx.risky.MainActivity",
+   "exported": true,
+   "permission": null,
+   "isLauncher": true
+  },
+  {
+   "kind": "provider",
+   "name": "fx.risky.Prov",
+   "exported": true,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "receiver",
+   "name": "fx.risky.Admin",
+   "exported": true,
+   "permission": "android.permission.BIND_DEVICE_ADMIN",
+   "isLauncher": false
+  },
+  {
+   "kind": "receiver",
+   "name": "fx.risky.Rcv",
+   "exported": true,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "service",
+   "name": "fx.risky.A11y",
+   "exported": true,
+   "permission": "android.permission.BIND_ACCESSIBILITY_SERVICE",
+   "isLauncher": false
+  },
+  {
+   "kind": "service",
+   "name": "fx.risky.NotifL",
+   "exported": true,
+   "permission": "android.permission.BIND_NOTIFICATION_LISTENER_SERVICE",
+   "isLauncher": false
+  },
+  {
+   "kind": "service",
+   "name": "fx.risky.Svc",
+   "exported": true,
+   "permission": null,
+   "isLauncher": false
+  }
+ ],
+ "trackerIds": [],
+ "sourceEvidenceId": "ev_6c95cbbc89b070126bcb8b9a0b12e3e23b8acadc3486a407ee8084dd4ab6abf3"
+}

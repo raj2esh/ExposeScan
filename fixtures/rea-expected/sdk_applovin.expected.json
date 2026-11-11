@@ -1,0 +1,198 @@
+{
+ "module": "sdk_applovin",
+ "packageName": "fx.sdkapplovin",
+ "minSdk": 26,
+ "targetSdk": 35,
+ "debuggable": true,
+ "allowBackup": false,
+ "cleartextAllowed": false,
+ "permissions": [
+  "android.permission.ACCESS_NETWORK_STATE",
+  "android.permission.ACCESS_WIFI_STATE",
+  "android.permission.INTERNET",
+  "android.permission.VIBRATE",
+  "com.android.vending.CHECK_LICENSE",
+  "com.google.android.gms.permission.AD_ID"
+ ],
+ "components": [
+  {
+   "kind": "activity",
+   "name": "com.applovin.adview.AppLovinFullscreenActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.applovin.adview.AppLovinFullscreenImmersiveActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.applovin.creative.MaxCreativeDebuggerActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.applovin.creative.MaxCreativeDebuggerDisplayedAdActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.applovin.mediation.MaxDebuggerActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.applovin.mediation.MaxDebuggerAdUnitDetailActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.applovin.mediation.MaxDebuggerAdUnitsListActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.applovin.mediation.MaxDebuggerAdUnitWaterfallsListActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.applovin.mediation.MaxDebuggerAxonEventsListActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.applovin.mediation.MaxDebuggerCmpNetworksListActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.applovin.mediation.MaxDebuggerDetailActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.applovin.mediation.MaxDebuggerMultiAdActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.applovin.mediation.MaxDebuggerTcfConsentStatusesListActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.applovin.mediation.MaxDebuggerTcfInfoListActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.applovin.mediation.MaxDebuggerTcfStringActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.applovin.mediation.MaxDebuggerTestLiveNetworkActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.applovin.mediation.MaxDebuggerTestModeNetworkActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.applovin.mediation.MaxDebuggerUnifiedFlowActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.applovin.mediation.MaxDebuggerWaterfallSegmentsActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.applovin.sdk.AppLovinWebViewActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "com.google.android.gms.common.api.GoogleApiActivity",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "activity",
+   "name": "fx.sdkapplovin.MainActivity",
+   "exported": true,
+   "permission": null,
+   "isLauncher": true
+  },
+  {
+   "kind": "provider",
+   "name": "com.applovin.sdk.AppLovinInitProvider",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "service",
+   "name": "com.applovin.impl.adview.activity.AppRestartDuringAdDetectionService",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "service",
+   "name": "com.applovin.impl.adview.activity.FullscreenAdService",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  }
+ ],
+ "trackerIds": [
+  "applovin"
+ ],
+ "sourceEvidenceId": "ev_eb82419d54f461a5a9c34d6b13c5aa7c0d696e15fea7479e8c31601f6434619a"
+}

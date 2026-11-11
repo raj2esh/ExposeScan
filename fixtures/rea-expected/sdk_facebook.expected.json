@@ -1,0 +1,51 @@
+{
+ "module": "sdk_facebook",
+ "packageName": "fx.sdkfacebook",
+ "minSdk": 26,
+ "targetSdk": 35,
+ "debuggable": true,
+ "allowBackup": false,
+ "cleartextAllowed": false,
+ "permissions": [
+  "android.permission.ACCESS_ADSERVICES_AD_ID",
+  "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+  "android.permission.ACCESS_ADSERVICES_CUSTOM_AUDIENCE",
+  "android.permission.ACCESS_ADSERVICES_TOPICS",
+  "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+  "com.google.android.gms.permission.AD_ID"
+ ],
+ "components": [
+  {
+   "kind": "activity",
+   "name": "fx.sdkfacebook.MainActivity",
+   "exported": true,
+   "permission": null,
+   "isLauncher": true
+  },
+  {
+   "kind": "provider",
+   "name": "com.facebook.internal.FacebookInitProvider",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "receiver",
+   "name": "com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "receiver",
+   "name": "com.facebook.CurrentAccessTokenExpirationBroadcastReceiver",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  }
+ ],
+ "trackerIds": [
+  "facebook-sdk"
+ ],
+ "sourceEvidenceId": "ev_f03703bf7258c44af20d5f0a8dc87eb657ec938bd64943c0e58c529289fbbe55"
+}

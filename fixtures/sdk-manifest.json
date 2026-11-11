@@ -1,0 +1,21 @@
+{
+  "_doc": "Maps each reference APK (built by me from one public SDK dependency; see apps/<module>) to the SDK/vendor/category it represents. hintRoots are vendor namespaces: the pipeline only attributes a package prefix to the SDK if it lies under one of them AND it is unique to this SDK versus every other reference APK. clean=true apps must produce zero tracker matches.",
+  "apps": [
+    {"module":"clean","clean":true},
+    {"module":"clean2","clean":true,"note":"androidx + okhttp + gson + work + room: common libraries that must never match"},
+    {"module":"risky","clean":true,"note":"risky permissions/components but no tracker SDK"},
+    {"module":"analytics","id":"firebase-analytics","name":"Firebase Analytics","vendor":"Google","category":"analytics","dep":"com.google.firebase:firebase-analytics:24.0.0","hintRoots":["com.google.firebase.analytics","com.google.android.gms.measurement"]},
+    {"module":"ads","id":"google-admob","name":"Google AdMob","vendor":"Google","category":"ads","dep":"com.google.android.gms:play-services-ads:25.5.0","hintRoots":["com.google.android.gms.ads"]},
+    {"module":"sdk_crashlytics","id":"firebase-crashlytics","name":"Firebase Crashlytics","vendor":"Google","category":"crash_reporting","dep":"com.google.firebase:firebase-crashlytics:21.0.1","hintRoots":["com.google.firebase.crashlytics"]},
+    {"module":"sdk_sentry","id":"sentry","name":"Sentry","vendor":"Sentry","category":"crash_reporting","dep":"io.sentry:sentry-android:8.63.0","hintRoots":["io.sentry"]},
+    {"module":"sdk_mixpanel","id":"mixpanel","name":"Mixpanel","vendor":"Mixpanel","category":"analytics","dep":"com.mixpanel.android:mixpanel-android:8.12.0","hintRoots":["com.mixpanel.android"]},
+    {"module":"sdk_amplitude","id":"amplitude","name":"Amplitude","vendor":"Amplitude","category":"analytics","dep":"com.amplitude:analytics-android:1.37.1","hintRoots":["com.amplitude"]},
+    {"module":"sdk_appsflyer","id":"appsflyer","name":"AppsFlyer","vendor":"AppsFlyer","category":"attribution","dep":"com.appsflyer:af-android-sdk:7.0.4","hintRoots":["com.appsflyer"]},
+    {"module":"sdk_adjust","id":"adjust","name":"Adjust","vendor":"Adjust","category":"attribution","dep":"com.adjust.sdk:adjust-android:5.8.1","hintRoots":["com.adjust.sdk"]},
+    {"module":"sdk_facebook","id":"facebook-sdk","name":"Facebook SDK","vendor":"Meta","category":"social","dep":"com.facebook.android:facebook-core:19.0.1","hintRoots":["com.facebook"]},
+    {"module":"sdk_onesignal","id":"onesignal","name":"OneSignal","vendor":"OneSignal","category":"messaging","dep":"com.onesignal:OneSignal:5.11.0","hintRoots":["com.onesignal"]},
+    {"module":"sdk_applovin","id":"applovin","name":"AppLovin","vendor":"AppLovin","category":"ads","dep":"com.applovin:applovin-sdk:13.7.0","hintRoots":["com.applovin"]},
+    {"module":"sdk_unityads","id":"unity-ads","name":"Unity Ads","vendor":"Unity","category":"ads","dep":"com.unity3d.ads:unity-ads:4.21.0","hintRoots":["com.unity3d.ads","com.unity3d.services"]},
+    {"module":"sdk_stripe","id":"stripe","name":"Stripe","vendor":"Stripe","category":"payments","dep":"com.stripe:stripe-android:23.26.0","hintRoots":["com.stripe.android"]}
+  ]
+}

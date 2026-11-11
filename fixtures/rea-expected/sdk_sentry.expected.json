@@ -1,0 +1,53 @@
+{
+ "module": "sdk_sentry",
+ "packageName": "fx.sdksentry",
+ "minSdk": 26,
+ "targetSdk": 35,
+ "debuggable": true,
+ "allowBackup": false,
+ "cleartextAllowed": false,
+ "permissions": [
+  "android.permission.INTERNET"
+ ],
+ "components": [
+  {
+   "kind": "activity",
+   "name": "fx.sdksentry.MainActivity",
+   "exported": true,
+   "permission": null,
+   "isLauncher": true
+  },
+  {
+   "kind": "provider",
+   "name": "androidx.lifecycle.ProcessLifecycleOwnerInitializer",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "provider",
+   "name": "io.sentry.android.core.SentryInitProvider",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "provider",
+   "name": "io.sentry.android.core.SentryPerformanceProvider",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  },
+  {
+   "kind": "provider",
+   "name": "io.sentry.ndk.SentryNdkPreloadProvider",
+   "exported": false,
+   "permission": null,
+   "isLauncher": false
+  }
+ ],
+ "trackerIds": [
+  "sentry"
+ ],
+ "sourceEvidenceId": "ev_70442ea0c5bb4efaa8fda5aef3918a06e4b7a116c143aefafa68c51ab0ed1587"
+}
